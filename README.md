@@ -18,3 +18,5 @@ Open http://localhost:5173
 - **Owner:** `/owner/login` — any email + password → Today, Calendar, Rooms, Bookings, Finance
 
 Data persists in `localStorage` (`golden-flame-app-state`). Use **Reset demo data** on the owner Today page to restore seeds.
+
+You know the drill
